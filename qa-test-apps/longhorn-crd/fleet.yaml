@@ -1,6 +1,6 @@
 defaultNamespace: longhorn-system
 helm:
   chart: longhorn-crd
-  repo: https://charts.rancher.io
+  repo: https://github.com/rancher/charts
   releaseName: longhorn-crd
   version: "110.1.1+up1.12.2"
